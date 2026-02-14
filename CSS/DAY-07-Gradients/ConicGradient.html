@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conic-Gradient</title>
+    <style>
+      .box {
+        width: 200px;
+        height: 200px;
+        margin: 30px auto;
+        border: 1px solid;
+      }
+      #box1 {
+        background-image: conic-gradient(red, yellow);
+      }
+      #box2 {
+        background-image: conic-gradient(
+          red 0deg 45deg,
+          yellow 45deg 60deg,
+          blue 60deg
+        );
+      }
+      #box3 {
+        border-radius: 50%;
+
+        background-image: conic-gradient(
+          red 0deg 90deg,
+          yellow 90deg 120deg,
+          blue 120deg
+        );
+      }
+
+       #box4 {
+        background-image: conic-gradient(
+          red 0deg 45deg,
+          white 45deg 315deg,
+          red 315deg
+        );
+      }
+     
+
+    </style>
+  </head>
+  <body>
+    <h1>3.Conic Gradient in CSS</h1>
+    <div class="box" id="box1"></div>
+    <div class="box" id="box2"></div>
+    <div class="box" id="box3"></div>
+    <div class="box" id="box4"></div>
+    <div class="box" id="box5"></div>
+  </body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Naturels Gallary</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .parent {
+        width: 100vw;
+        height: 100vh;
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        padding: 25px;
+    
+      }
+      .child {
+        background-color: aqua;
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        color: white;
+      }
+      #child1 {
+        grid-column: 1/4;
+        background-image: url(https://media.istockphoto.com/id/636208094/photo/tropical-jungle.jpg?s=612x612&w=0&k=20&c=3S-pXUxM-gWEPK9ocEPU-KG3clexrw6iIru-8QYEfl0=);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+      }
+      #child2 {
+        background-image: url(https://images.unsplash.com/photo-1554629947-334ff61d85dc?q=80&w=736&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        grid-column: 4/7;
+        grid-row: 1/4;
+      }
+      #child3 {
+        grid-column: 1/3;
+        background-image: url(https://www.shutterstock.com/image-photo/sand-dunes-sahara-desert-amazing-600nw-2621487257.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+      }
+      #child4 {
+        grid-column: 3;
+        grid-row: 2/4;
+        background-image: url(https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+      }
+      #child5 {
+        grid-column: 1/2;
+        background-image: url(https://media.istockphoto.com/id/693474546/photo/iceberg-floating-in-arctic-sea.jpg?s=612x612&w=0&k=20&c=7JISfbPbqqOXzkwtqBuGJZi5hI1m4xhZTtuQH4kJLIk=);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+      }
+      #child6 {
+        grid-column: 2/3;
+        background-image: url(https://img.freepik.com/free-photo/weather-effects-composition_23-2149853295.jpg?semt=ais_hybrid&w=740&q=80);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+      }
+      p{
+        background-color:rgba(0, 0, 0, 0.3);
+        margin-top: 10px;
+        padding: 4px 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="parent">
+      <div class="child" id="child1"><p>Forest</p></div>
+      <div class="child" id="child2"><p>Mountain</p></div>
+      <div class="child" id="child3"><p>Desert</p></div>
+      <div class="child" id="child4"><p>Beach</p></div>
+      <div class="child" id="child5"><p>Iceberg</p></div>
+      <div class="child" id="child6"><p>Rain</p></div>
+    </div>
+  </body>
+</html>

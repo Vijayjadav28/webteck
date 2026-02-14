@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <fieldset>
+            <legend><h1>Registration Form</h1></legend>
+            <table>
+                <tr>
+                    <td><label for="FirstName"></label>FirstName:</td>
+                    <td><input type="FirstName" name="FirstName" placeholder="Enter Your FIrst Name" required></td>
+                </tr>
+                <tr>
+                    <td><label for="LastName">LastName:</label></td>
+                    <td><input type="LastName" name="LastName" placeholder="Enter Your Last Name" required></td>
+                </tr>
+                <tr>
+                    <td><label for="Dob">Dob:</label></td>
+                    <td><input type="date" required></td>
+                </tr>
+                <tr>
+                    <td><label for="Gender">Gender:</label></td>
+                    <td>
+                        <input type="radio" name="Gender" value="Male" required>Male
+                        <input type="radio" name="Gender" value="Female" required>Female
+                        <input type="radio" name="Gender" value="Others" required>Others
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="Skills">Skills</label></td>
+                    <td>
+                        <label for="html">
+                            <input type="checkbox" name="html" value="html" id="html">HTML
+                        </label>
+        
+                        <label for="css">
+                            <input type="checkbox" name="css" value="css" id="css">CSS
+                        </label>
+    
+                        <label for="js">
+                            <input type="checkbox" name="js" value="Js" id="js">JavaScript
+                        </label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="Course">Select Your Course:</label></td>
+                    <td>
+                        <select name="Course" id="">
+                            <option disabled selected>--Select Your Course--</option>
+                            <option value="JavaScript">JavaScript</option>
+                            <option value="React JS">React js</option>
+                            <option value="Node Js">Node Js</option>
+                            <option value="Python">Python</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="Price">Course Price</label></td>
+                    <td><input type="range" name="Price" min="15000" max="30000" step="3000"></td>
+                </tr>
+                <tr>
+                    <td><label for="PL">Select Pl For Course:</label></td>
+                    <td>
+                        <input type="text" name="PL" list="lang">
+                        <datalist id="lang">
+                            <option value="Hinglish">Hinglish</option>
+                            <option value="English">English</option>
+                            <option value="Hindi">Hindi</option>
+                            <option value="Gujrati">Gujrati</option>
+                            <option value="Telugu">Telugu</option>
+                        </datalist>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="Adress">Adress:</label></td>
+                    <td>
+                        <textarea name="Adress" name="Adress" id="" placeholder="Enter Your Adress..."></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Upload Resume:</td>
+                    <td><input type="file" ></td>
+                </tr>
+                <tr>
+                    <td><label for="">Terms & Conditions:</label></td>
+                    <td>
+                        <input type="checkbox">
+                        I Accept all T&C
+                    </td>
+                </tr>
+
+                
+                <tr>
+                    <td>
+                        <input type="reset" value="Reset Form">
+                    </td>
+                    <td>
+                        <input type="submit" value="Submit Form">
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+</body>
+</html>

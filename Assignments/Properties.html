@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>House Properties</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      .header {
+        text-align: center;
+        margin-top: 20px;
+      }
+      .header-para {
+        color: grey;
+      }
+
+      .box {
+        position: relative;
+        width: 166px;
+        height: 110px;
+        display: inline-block;
+        margin: 10px 5px;
+        border-radius: 4px;
+        box-shadow: rgba(0, 0, 0, 0.65) 0px 5px 15px;
+        background-size: cover;
+        background-repeat: no-repeat;
+      }
+      .container {
+        height: 800px;
+        width: 88%;
+        margin: 10px auto;
+        text-align: center;
+      }
+      #box1 {
+        background-image: url(https://images.pexels.com/photos/186077/pexels-photo-186077.jpeg?cs=srgb&dl=pexels-binyaminmellish-186077.jpg&fm=jpg);
+      }
+      #box2 {
+        background-image: url(https://lh4.googleusercontent.com/OljzWa2o_v9hzbU4ssWVn3DdOcaTx_cKecch2IG6xuByffH6RqFNcL2qDzXMnqFT5S-M_CAnyigz6bh66phNQjlrevcts79jVepTyoK5BZohUfGFo3abaryV3PbFvVijV6GdZnVN8eAQZzsA7GTUfhE);
+      }
+      #box3 {
+        background-image: url(https://media.istockphoto.com/id/1987630154/photo/a-black-and-white-luxury-home-with-a-sunset.jpg?s=612x612&w=0&k=20&c=zGERIVpfMD6NsKc5WsYfReNz6Wj0nJuDOYmt93NA43k=);
+      }
+      #box4 {
+        background-image: url(https://da28rauy2a860.cloudfront.net/completehome/wp-content/uploads/2021/03/03114534/Millbrook-Homes-58series-1.jpg);
+      }
+      #box5 {
+        background-image: url(https://media.istockphoto.com/id/1415886887/photo/freshly-painted-craftsman-bungalow-house.jpg?s=612x612&w=0&k=20&c=lcwiyJqjUoIM0FfRb3TwV2BzUY8RS7oT9zFmZGv4nLI=);
+      }
+      #box6 {
+        background-image: url(https://cdn.houseplansservices.com/product/si3lgiouiuap9scoj2lers3s0i/w560x373.jpg?v=3);
+      }
+      #box7 {
+        background-image: url(https://images.squarespace-cdn.com/content/v1/65a8583b3f2bb32732bff587/63ff3986-3c95-4422-bdaa-6a373b71140d/Custom-Luxury-Home-Dallas.jpg);
+      }
+
+      #box8 {
+        background-image: url(https://thumbs.dreamstime.com/b/older-traditional-north-america-home-winter-older-home-snow-108340425.jpg);
+      }
+
+      .inner-box {
+        height: 58px;
+        width: 130px;
+        margin: 48px 20px;
+        background-color: rgba(9, 0, 0, 0.4);
+      }
+      .inner-heading {
+        color: white;
+        font-size: 12px;
+        padding-top: 5px;
+      }
+      .inner-box p {
+        font-size: 8px;
+        color: white;
+        margin-top: 2px;
+      }
+      .btn {
+        margin-top: 9px;
+        height: 15px;
+        width: 70px;
+        font-size: 8px;
+        background-color: rgb(118, 218, 118);
+        color: white;
+        border: none;
+        border-radius: 3px;
+      }
+      .top-btn {
+        position: absolute;
+        top: 3px;
+        left: 4px;
+        height: 15px;
+        width: 40px;
+        font-size: 8px;
+        background-color: red;
+        color: white;
+        border-radius: 2px;
+        border: none;
+      }
+      .sale {
+        background-color: rgb(255, 165, 0);
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <h1>Recent Properties</h1>
+      <p class="header-para">
+        Discover how much latest Properties have been sold for.
+      </p>
+    </header>
+    <main>
+      <div class="container">
+        <div class="box" id="box1">
+          <button class="top-btn">For Rent</button>
+
+          <div class="inner-box">
+            <h2 class="inner-heading">176 kingsberry Anderson</h2>
+            <p>Navrangpura,ahemedabad,360003</p>
+            <button class="btn">₹10000/Month</button>
+          </div>
+        </div>
+        <div class="box" id="box2">
+          <button class="top-btn sale">For Sale</button>
+          <div class="inner-box">
+            <h2 class="inner-heading">13 Jemina Dowrence</h2>
+            <p>paldi,ahemedabad,360013</p>
+            <button class="btn">₹9000/Month</button>
+          </div>
+        </div>
+        <div class="box" id="box3">
+          <button class="top-btn rent">For Rent</button>
+          <div class="inner-box">
+            <h2 class="inner-heading">99 Ajay Brothers</h2>
+            <p>Mavdi,Rajkot,360003</p>
+            <button class="btn">₹7500/Month</button>
+          </div>
+        </div>
+        <div class="box" id="box4">
+          <button class="top-btn rent">For Rent</button>
+          <div class="inner-box">
+            <h2 class="inner-heading">44 Amit Rawat</h2>
+            <p>ShivajiNagar,Pune,360003</p>
+            <button class="btn">₹3100/Month</button>
+          </div>
+        </div>
+        <div class="box" id="box5">
+          <button class="top-btn sale">For Sale</button>
+          <div class="inner-box">
+            <h2 class="inner-heading">123,svastikchowk</h2>
+            <p>Navrangpura,ahd,360003</p>
+            <button class="btn">₹6700/Month</button>
+          </div>
+        </div>
+        <div class="box" id="box6">
+          <button class="top-btn rent">For Rent</button>
+          <div class="inner-box">
+            <h2 class="inner-heading">176 kingsberry Anderson</h2>
+            <p>Navrangpura,ahd,360003</p>
+            <button class="btn">₹23000/Month</button>
+          </div>
+        </div>
+        <div class="box" id="box7">
+          <button class="top-btn sale">For Sale</button>
+          <div class="inner-box">
+            <h2 class="inner-heading">176 kingsberry Anderson</h2>
+            <p>Navrangpura,ahd,360003</p>
+            <button class="btn">₹9900/Month</button>
+          </div>
+        </div>
+        <div class="box" id="box8">
+          <button class="top-btn sale">For Sale</button>
+          <div class="inner-box">
+            <h2 class="inner-heading">176 kingsberry Anderson</h2>
+            <p>Navrangpura,ahd,360003</p>
+            <button class="btn">₹6500/Month</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

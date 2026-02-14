@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>steps,readonly,minlength,maxlength,pattern attributes</h1>
+    <form action="">
+        <label for="">Price:</label>
+        <input type="range" min="0" max="100" step="20">
+        <br>
+        <br>
+        <label for="">Pan Card</label>
+        <input type="text" name="" id="" minlength="3" maxlength="7">
+        <br>
+        <br>
+        <label for="">Password</label>
+        <input type="text" pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8}$" 
+
+        title="Password must be Includes Uppercase lowercase and Number"
+        required
+        >
+
+        <button>Submit</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Psuedo Element Selector</title>
+    <style>
+        p::first-letter{
+            font-size: 25px;
+            color:red
+        }
+        #para2::first-line{
+            font-size:20px;
+            color:blue;
+        }
+        #para2::after{
+            content:"end";
+            color: blue;
+            font-size: 30px;
+        }
+        #para2::before{
+            content:"Start";
+            color: blue;
+            font-size: 30px;
+        }
+    </style>
+  </head>
+  <body>
+    <h1>5.Psuedo-Element Selector</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad, totam!</p>
+    <p id="para2">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. <br>
+         Sit quam minus commodi dolorum similique deserunt assumenda, earum nihil itaque doloremque pariatur vel a odio non ipsum. Ea in maxime officiis.
+    </p>
+  </body>
+</html>

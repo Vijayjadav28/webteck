@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UiElementSelector</title>
+    <style>
+        input:enabled{
+            background-color: aqua;
+        }
+        input:disabled{
+            cursor: not-allowed;
+        }
+        input:checked{
+            accent-color: red;
+        }
+        input[type="radio"]{
+            accent-color: green;
+        }
+    </style>
+</head>
+<body>
+    <h1>Ui Element Selector</h1>
+    <div>
+        <label for="">UserName:</label>
+        <input type="text" placeholder="Enter UserName">
+
+        <br>
+        <br>
+        <div>
+            <label for="">Admin</label>
+            <input type="text" disabled placeholder="Not Allowed">
+        
+        </div>
+        <br>
+        <div>
+            <label for="">
+                <input type="checkbox" checked name="">I Accept Terms & Condition
+            </label>
+        </div>
+        <br>
+        
+    <input type="radio">
+    </div>
+</body>
+</html>
